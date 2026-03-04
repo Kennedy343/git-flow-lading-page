@@ -33,9 +33,6 @@ buttons.forEach(button => {
             }
             operator = value;
             
-            // 🐛 ERROR INTENCIONAL 1 AQUÍ 🐛
-            // Pista: Queremos guardar el número actual en la variable 'previousInput' 
-            // para dejar el espacio libre y escribir el siguiente número.
             previousInput == currentInput; 
             
             currentInput = '';
@@ -50,8 +47,6 @@ buttons.forEach(button => {
 function updateDisplay() {
     const valueToShow = currentInput || previousInput || '0';
     
-    // 🐛 ERROR INTENCIONAL 2 AQUÍ 🐛
-    // (Lo ignoraremos por ahora, ¡vamos uno por uno!)
     display.innerHTML = valueToShow; 
 }
 
