@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Glassmorphism</title>
+    <link href="/src/style.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-br from-blue-500 via-indigo-500 to-purple-600 flex items-center justify-center h-screen">
+    
+    <div class="bg-white/10 backdrop-blur-lg border border-white/20 p-6 rounded-3xl shadow-[0_8px_32px_0_rgba(31,38,135,0.37)] w-80">
+        
+        <input type="text" id="display" class="w-full mb-6 p-4 text-right bg-white/5 border border-white/10 rounded-xl text-3xl font-mono text-white focus:outline-none shadow-inner placeholder-white/50" disabled value="0">
+        
+        <div class="grid grid-cols-4 gap-3">
+            <button class="btn" data-action="clear">C</button>
+            <button class="btn" data-action="operator" data-value="/">/</button>
+            <button class="btn" data-action="operator" data-value="*">×</button>
+            <button class="btn" data-action="operator" data-value="-">-</button>
+
+            <button class="btn" data-value="7">7</button>
+            <button class="btn" data-value="8">8</button>
+            <button class="btn" data-value="9">9</button>
+            <button class="btn" data-action="operator" data-value="+">+</button>
+
+            <button class="btn" data-value="4">4</button>
+            <button class="btn" data-value="5">5</button>
+            <button class="btn" data-value="6">6</button>
+            <button class="btn" data-value="(">(</button>
+
+            <button class="btn" data-value="1">1</button>
+            <button class="btn" data-value="2">2</button>
+            <button class="btn" data-value="3">3</button>
+            <button class="btn" data-value=")">)</button>
+
+            <button class="btn" data-value="0">0</button>
+            <button class="btn" data-value=".">.</button>
+            <button class="btn col-span-2" data-action="calculate">=</button>
+        </div>
+    </div>
+
+</body>
+</html>
