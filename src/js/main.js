@@ -33,7 +33,7 @@ buttons.forEach(button => {
             }
             operator = value;
             
-            previousInput == currentInput; 
+            previousInput = currentInput; 
             
             currentInput = '';
             
@@ -47,7 +47,7 @@ buttons.forEach(button => {
 function updateDisplay() {
     const valueToShow = currentInput || previousInput || '0';
     
-    display.innerHTML = valueToShow; 
+    display.value = valueToShow;
 }
 
 function calculate() {
